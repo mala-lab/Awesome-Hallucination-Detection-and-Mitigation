@@ -201,6 +201,8 @@ We will continue to update this list with the latest resources. If you find any 
 
 - [Li2026] SPARK: Adaptive Parametric Knowledge Participation for Faithful Retrieval-Augmented Generation in *Arxiv*, 2026. [\[paper\]](https://arxiv.org/abs/2606.27786)[\[code\]](https://github.com/OpenBMB/SHIFT)
 
+- [Xie2026] Over-Searching in Search-Augmented Large Language Models in *EACL*, 2026. [\[paper\]](https://aclanthology.org/2026.eacl-long.361/)[\[code\]](https://github.com/apple/ml-over-searching)
+
 
 ### Alignment-Fine-tuning
 
