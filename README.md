@@ -175,6 +175,8 @@ We will continue to update this list with the latest resources. If you find any 
 
 - [Wang2025] Image Tokens Matter: Mitigating Hallucination in Discrete Tokenizer-based Large Vision-Language Models via Latent Editing  in *Arxiv*, 2025. [\[paper\]](https://arxiv.org/abs/2505.21547)[\[code\]](https://github.com/weixingW/CGC-VTD/tree/main) 
 
+- [Li2026] Mitigating Hallucinations in Large Language Models via Decoder Layer Skipping in *ICASSP*, 2026. [\[paper\]](https://arxiv.org/abs/2606.00819)
+
 
 
 ### External Knowledge 
